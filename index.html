@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Archaeology Explorer — Prototype</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🌍 Archaeology Explorer — Prototype</h1>
+
+  <!-- WORLD MAP SCENE -->
+  <div id="scene-world" class="scene active">
+    <div class="map-container">
+      <img src="images/map.png" alt="World Map" class="map" />
+      <button class="land-button" id="btn-chernobyl" title="Chernobyl">Chernobyl</button>
+    </div>
+  </div>
+
+  <!-- CHERNOBYL SCENE -->
+  <div id="scene-chernobyl" class="scene">
+    <div class="chernobyl-container">
+
+      <!-- Canvas: width/height attributes define internal pixel size.
+           We set to match the container (960x540). -->
+      <canvas id="gameCanvas" width="960" height="540"></canvas>
+
+      <!-- Dialog box -->
+      <div id="dialog" class="dialog"></div>
+
+      <!-- Back button -->
+      <button id="back-to-world" class="back-btn">Back to Map</button>
+
+      <!-- Question marks (place centers above hazmat heads) -->
+      <!-- We'll position these so they center over the canvas coords used in script.js -->
+      <button class="qmark" data-dialog="Left hazmat: radioactivity traces." style="left:252px; top:380px;">?</button>
+      <button class="qmark" data-dialog="Right hazmat: personal effects." style="left:352px; top:390px;">?</button>
+      <!-- optional third qmark above the car/pigeon -->
+      <button class="qmark" data-dialog="Dead pigeon. Could be contaminated." style="left:680px; top:420px;">?</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
